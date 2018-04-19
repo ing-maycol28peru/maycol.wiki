@@ -1,0 +1,10 @@
+* La Criptologia 
+
+<p><b>Es la ciencia que se a dedica a estudiar la forma de ocultar la información mediante técnicas que oculten nuestro contenido , de la misma forma como si alguien no sabe nuestro pasword.</b></p>
+[[https://es.wikipedia.org/wiki/Criptograf%C3%ADa#/media/File:Lorenz-SZ42-2.jpg]]
+
+<p><b> Por otro lado ; el resultado de la criptologia es la criptografia.<hr>Pues esta se comenzo a utilizar por  razones politicas y militares para proteger la informacion  privilegiada. La forma mas comun , es por el cifrado , de manera que una informacion , mediante el cifrado , pasa a ser una informacion encriptada.                      </b></p>
+
+<p><b> El cifrado se realiza mediante un algoritmo que es muy complejo y demora dias de  lograr su desarrollo completo , por su puesto dependiendo de la cantidad de informacion , este sera mas complejo   </b></p>
+==
+
